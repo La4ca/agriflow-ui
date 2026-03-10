@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  body { @apply bg-background text-foreground; }
+}
+
+/* ===== AGRIFLOW DARK THEME ===== */
+.agriflow-dark {
+  color-scheme: dark;
+  --af-bg:         #0d1117;
+  --af-surface:    #161b27;
+  --af-surface2:   #0f1520;
+  --af-border:     #1e2736;
+  --af-border2:    #243048;
+  --af-text-hi:    #f1f5f9;
+  --af-text-md:    #cbd5e1;
+  --af-text-lo:    #64748b;
+  --af-text-dim:   #334155;
+  --af-accent:     rgba(16,185,129,0.12);
+  --af-accent-txt: #34d399;
+}
+
+.agriflow-dark body,
+.agriflow-dark { background: var(--af-bg); }
+
+/* Sidebar */
+.agriflow-dark .af-sidebar {
+  background: var(--af-surface) !important;
+  border-color: var(--af-border) !important;
+}
+.agriflow-dark .af-logo-border { border-color: var(--af-border) !important; }
+.agriflow-dark .af-brand       { color: var(--af-text-hi) !important; }
+.agriflow-dark .af-subbrand    { color: var(--af-text-dim) !important; }
+
+/* Nav links */
+.agriflow-dark .af-nav-section { color: var(--af-text-dim) !important; }
+.agriflow-dark .af-nav-item    { color: var(--af-text-lo) !important; }
+.agriflow-dark .af-nav-item:hover {
+  background: rgba(255,255,255,0.04) !important;
+  color: var(--af-text-md) !important;
+}
+.agriflow-dark .af-nav-active  {
+  background: var(--af-accent) !important;
+  color: var(--af-accent-txt) !important;
+}
+.agriflow-dark .af-nav-active svg { color: var(--af-accent-txt) !important; }
+.agriflow-dark .af-nav-dot     { background: var(--af-accent-txt) !important; }
+
+/* Top header */
+.agriflow-dark .af-header {
+  background: rgba(13,17,23,0.9) !important;
+  border-color: var(--af-border) !important;
+}
+.agriflow-dark .af-search-input {
+  background: var(--af-surface) !important;
+  border-color: var(--af-border) !important;
+  color: var(--af-text-md) !important;
+}
+.agriflow-dark .af-search-input::placeholder { color: var(--af-text-dim) !important; }
+
+/* Main bg */
+.agriflow-dark .af-main { background: var(--af-bg) !important; }
+
+/* User panel */
+.agriflow-dark .af-user-panel  { border-color: var(--af-border) !important; }
+.agriflow-dark .af-user-hover:hover { background: rgba(255,255,255,0.04) !important; }
+.agriflow-dark .af-username    { color: var(--af-text-hi) !important; }
+.agriflow-dark .af-perm-label  { color: var(--af-text-dim) !important; }
+.agriflow-dark .af-perm-active  { background: rgba(16,185,129,0.15) !important; color: var(--af-accent-txt) !important; }
+.agriflow-dark .af-perm-inactive{ background: rgba(255,255,255,0.04) !important; color: var(--af-text-dim) !important; text-decoration: line-through; }
+
+/* Generic white card → dark card */
+.agriflow-dark .bg-white       { background-color: var(--af-surface) !important; }
+.agriflow-dark .bg-slate-50,
+.agriflow-dark .bg-\[#f6f9f7\] { background-color: var(--af-bg) !important; }
+.agriflow-dark .bg-slate-100   { background-color: #1e2736 !important; }
+.agriflow-dark .border-slate-100 { border-color: var(--af-border) !important; }
+.agriflow-dark .border-slate-200 { border-color: var(--af-border2) !important; }
+.agriflow-dark .text-slate-900  { color: var(--af-text-hi) !important; }
+.agriflow-dark .text-slate-800  { color: #e2e8f0 !important; }
+.agriflow-dark .text-slate-700  { color: var(--af-text-md) !important; }
+.agriflow-dark .text-slate-600  { color: #94a3b8 !important; }
+.agriflow-dark .text-slate-500  { color: var(--af-text-lo) !important; }
+.agriflow-dark .text-slate-400  { color: var(--af-text-dim) !important; }
+.agriflow-dark .text-slate-300  { color: #243048 !important; }
+.agriflow-dark .divide-slate-50 > * + * { border-color: #1a2236 !important; }
+.agriflow-dark select, .agriflow-dark input, .agriflow-dark textarea {
+  background-color: #1a2236 !important;
+  border-color: var(--af-border2) !important;
+  color: var(--af-text-md) !important;
+}
+.agriflow-dark select option { background: #161b27; }
+
+/* Scrollbar */
+.agriflow-dark ::-webkit-scrollbar        { width: 4px; height: 4px; }
+.agriflow-dark ::-webkit-scrollbar-track  { background: transparent; }
+.agriflow-dark ::-webkit-scrollbar-thumb  { background: #1e2736; border-radius: 4px; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
