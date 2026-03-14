@@ -45,7 +45,7 @@ export default function Reports() {
       {/* Monthly Delivery Chart */}
       <div className="bg-white rounded-2xl border border-slate-100 p-5">
         <h3 className="text-base font-bold text-slate-900 mb-1">Monthly Delivery Volume</h3>
-        <p className="text-xs text-slate-400 mb-5">Total food delivered vs waste (kg) — Cebu Province</p>
+        <p className="text-xs text-slate-400 mb-5">Total food delivered vs waste (kg) → Cebu Province</p>
         <ResponsiveContainer width="100%" height={260}>
           <BarChart data={monthlyData} barGap={4}>
             <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />

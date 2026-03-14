@@ -52,8 +52,12 @@ export default function LoginPage() {
         {/* Left Panel */}
         <div className="flex-1 flex flex-col justify-center px-2 py-8">
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center shadow-2xl shadow-emerald-500/30">
-              <Sprout className="w-7 h-7 text-white" />
+            <div className="w-24 h-13 rounded-xl bg-white flex items-center justify-center shadow-lg shadow-emerald-500/20 shrink-0">
+            <img 
+              src="assets/logo/logo.png"
+              alt="AgriFlow Logo"
+              className="w-30 h-30 object-contain"
+            />
             </div>
             <div>
               <h1 className="text-3xl font-extrabold text-white tracking-tight">AgriFlow</h1>
@@ -61,10 +65,10 @@ export default function LoginPage() {
             </div>
           </div>
           <h2 className="text-2xl font-bold text-white mb-2 leading-tight">
-            Connecting surplus to need,<br />across every barangay.
+            Connecting surplus to needs<br />across every barangay.
           </h2>
           <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-            A real-time food distribution intelligence platform piloted in Cebu — designed to scale across the Philippines.
+            A real-time food distribution intelligence platform piloted in Cebu, designed to scale across the Philippines.
           </p>
 
           {/* Quick Login Credentials */}
@@ -154,7 +158,7 @@ export default function LoginPage() {
 
           <p className="text-center text-xs text-slate-400 mt-6">
             AgriFlow Pilot Program · Cebu Province<br/>
-            <span className="text-emerald-600 font-medium">Powered by DOST & DA Philippines</span>
+            <span className="text-emerald-600 font-medium">Powered by Matira Matibay</span>
           </p>
         </div>
       </div>

@@ -33,7 +33,7 @@ export default function LiveMap() {
       <div className="px-5 py-4 border-b border-slate-100 flex flex-wrap items-center gap-3 justify-between">
         <div>
           <h3 className="text-base font-bold text-slate-900">Live Interactive Map</h3>
-          <p className="text-xs text-slate-400 mt-0.5">Cebu Province — Demand zones, surplus sources & water stations</p>
+          <p className="text-xs text-slate-400 mt-0.5">Cebu Province → Demand zones, surplus sources & water stations</p>
         </div>
         {/* Layer Toggles */}
         <div className="flex flex-wrap gap-2">

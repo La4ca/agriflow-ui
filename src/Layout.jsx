@@ -1,10 +1,13 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { createPageUrl } from "@/utils";
+// import logo from "assets/logo/agriflow-logo.png";
 import {
   LayoutDashboard, Map, BarChart3, Link2, Bell, Tractor,
   Users, FileBarChart2, Truck, ClipboardList, Menu, X, Sprout, Search, LogOut, Shield, Moon, Sun,
 } from "lucide-react";
+
+
 import { motion, AnimatePresence } from "framer-motion";
 import { useAuth } from "./components/agriflow/AuthContext";
 import LoginPage from "./components/agriflow/LoginPage";
@@ -79,13 +82,17 @@ function AppShell({ children, currentPageName }) {
       <aside className={`af-sidebar fixed lg:sticky top-0 left-0 z-50 h-screen w-[232px] bg-white border-r border-slate-100 flex flex-col transition-transform duration-300 ${sidebarOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}`}>
         {/* Logo */}
         <div className="af-logo-border px-4 h-[60px] flex items-center gap-2.5 border-b border-slate-100 shrink-0">
-          <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/20 shrink-0">
-            <Sprout className="w-[18px] h-[18px] text-white" />
+          <div className="w-24 h-11 rounded-xl bg-white flex items-center justify-center shadow-lg shadow-emerald-500/20 shrink-0">
+            <img 
+              src="assets/logo/logo1.png"
+              alt="AgriFlow Logo"
+              className="w-30 h-30 object-contain"
+            />
           </div>
-          <div className="min-w-0">
+          {/* <div className="min-w-0">
             <span className="af-brand font-extrabold text-slate-900 text-base tracking-tight block">AgriFlow</span>
             <p className="af-subbrand text-[9px] text-slate-400 tracking-widest uppercase">Cebu Pilot</p>
-          </div>
+          </div> */}
           <button onClick={() => setSidebarOpen(false)} className="ml-auto lg:hidden p-1 rounded-lg hover:bg-slate-100">
             <X className="w-4 h-4 text-slate-400" />
           </button>

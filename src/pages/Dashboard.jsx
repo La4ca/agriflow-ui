@@ -4,6 +4,7 @@ import KpiCard from "../components/agriflow/KpiCard";
 import WeeklyChart from "../components/agriflow/WeeklyChart";
 import CategoryChart from "../components/agriflow/CategoryChart";
 import ActivityFeed from "../components/agriflow/ActivityFeed";
+
 import { Wheat, AlertTriangle, Droplets, Link2, Tractor, Truck } from "lucide-react";
 
 const kpiIcons = [Wheat, AlertTriangle, Droplets, Link2, Tractor, Truck];
@@ -15,7 +16,7 @@ export default function Dashboard() {
       {/* Page Header */}
       <div>
         <h2 className="text-xl font-bold text-slate-900">Overview</h2>
-        <p className="text-sm text-slate-400 mt-0.5">AgriFlow — Cebu Province food distribution intelligence</p>
+        <p className="text-sm text-slate-400 mt-0.5">AgriFlow → Cebu Province food distribution intelligence</p>
       </div>
 
       {/* KPI Grid */}

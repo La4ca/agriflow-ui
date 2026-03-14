@@ -113,7 +113,7 @@ export default function Transportation() {
         </div>
         <div className="flex items-center gap-2 text-xs text-emerald-600 font-semibold bg-emerald-50 px-3 py-1.5 rounded-full">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-          Live — updates every 4s
+          Live → updates every 4s
         </div>
       </div>
 

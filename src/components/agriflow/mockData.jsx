@@ -1,10 +1,10 @@
 // AgriFlow Mock Data — Cebu, Philippines Focus
 
 export const MOCK_USERS = [
-    { id: 1, email: "admin@agriflow.ph", password: "admin123", name: "Maria Santos", role: "admin", avatar: "MS", department: "System Administration" },
-    { id: 2, email: "monitor@agriflow.ph", password: "monitor123", name: "Juan dela Cruz", role: "monitor", avatar: "JC", department: "Field Monitoring" },
-    { id: 3, email: "approver@agriflow.ph", password: "approve123", name: "Ana Reyes", role: "approver", avatar: "AR", department: "Logistics & Approval" },
-    { id: 4, email: "dataentry@agriflow.ph", password: "data123", name: "Carlo Mendoza", role: "data_entry", avatar: "CM", department: "Data Management" },
+    { id: 1, email: "admin@agriflow.ph", password: "admin123", name: "Laica Cabatana", role: "admin", avatar: "LC", department: "System Administration" },
+    { id: 2, email: "monitor@agriflow.ph", password: "monitor123", name: "Shyna Labay", role: "monitor", avatar: "SL", department: "Field Monitoring" },
+    { id: 3, email: "approver@agriflow.ph", password: "approve123", name: "Seth Canencia", role: "approver", avatar: "SC", department: "Logistics & Approval" },
+    { id: 4, email: "dataentry@agriflow.ph", password: "data123", name: "Jusha Arcilla", role: "data_entry", avatar: "JA", department: "Data Management" },
   ];
   
   export const ROLE_PERMISSIONS = {
@@ -73,7 +73,7 @@ export const MOCK_USERS = [
     { id: 18, lat: 10.6700, lng: 124.0000, type: "surplus", label: "Sogod Agri Coop",      crop: "Vegetables Mix",    qty: "2,100 kg",  stockAvailable: 2100, farmer: "Sogod"     },
     { id: 19, lat: 10.7556, lng: 124.0188, type: "surplus", label: "Northern Harvest Co",  crop: "Rice & Coconut",    qty: "3,200 kg",  stockAvailable: 3200, farmer: "Catmon"    },
     { id: 20, lat: 9.8700,  lng: 123.5400, type: "surplus", label: "Dalaguete Growers",    crop: "Sweet Potato",      qty: "950 kg",    stockAvailable: 950,  farmer: "Dalaguete" },
-    // Water Stations
+    // Water Stations ni sya ari 
     { id: 21, lat: 10.4000, lng: 123.8500, type: "water",   label: "Lahug Reservoir",      level: 74, status: "normal" },
     { id: 22, lat: 10.2800, lng: 123.8200, type: "water",   label: "Naga Dam",             level: 48, status: "low" },
     { id: 23, lat: 10.6500, lng: 123.9500, type: "water",   label: "Kotkot Dam",           level: 62, status: "normal" },
