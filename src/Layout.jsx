@@ -83,10 +83,10 @@ function AppShell({ children, currentPageName }) {
         {/* Logo */}
         <div className="af-logo-border px-4 h-[60px] flex items-center gap-2.5 border-b border-slate-100 shrink-0">
           <div className="w-24 h-11 rounded-xl bg-white flex items-center justify-center shadow-lg shadow-emerald-500/20 shrink-0">
-            <img 
-              src="assets/logo/logo1.png"
+            <img
+              src="/logo1.png"
               alt="AgriFlow Logo"
-              className="w-30 h-30 object-contain"
+              className="w-24 h-24 object-contain"
             />
           </div>
           {/* <div className="min-w-0">

@@ -53,8 +53,13 @@ export default function LoginPage() {
         <div className="flex-1 flex flex-col justify-center px-2 py-8">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-24 h-13 rounded-xl bg-white flex items-center justify-center shadow-lg shadow-emerald-500/20 shrink-0">
-            <img 
+            {/* <img 
               src="assets/logo/logo.png"
+              alt="AgriFlow Logo"
+              className="w-30 h-30 object-contain"
+            /> */}
+            <img
+              src="/logo.png"
               alt="AgriFlow Logo"
               className="w-30 h-30 object-contain"
             />
